@@ -1,6 +1,6 @@
 # SketchLongVideo Utilities
 
-The [dataset download][sketchlongvideo] opens the shared `SketchLongVideo Dataset` folder, containing three source subsets: `self-collected` (20 sequences, 201 triplets), `AnimeShooter` (96 sequences, 932 triplets), and `AI-generated` (10 sequences, 100 triplets).
+The [dataset download][sketchlongvideo] is available on Kaggle. SketchLongVideo contains three source subsets: `self-collected` (20 sequences, 201 triplets), `AnimeShooter` (96 sequences, 932 triplets), and `AI-generated` (10 sequences, 100 triplets).
 
 Each `video_XXX` package aligns files by a shared stem:
 
@@ -50,4 +50,4 @@ The recognition output fields are `appearance_prompt` and `motion_prompt`. This 
 
 Original third-party videos and model weights are not bundled here. Source media remain subject to their original rights and usage terms.
 
-[sketchlongvideo]: https://unisyd-my.sharepoint.com/:f:/g/personal/chuanzhi_xu_sydney_edu_au/IgDJVV8IRQmbSLkgMj7NnchaAS29iBpAs3t2L4Lkr0-0qLQ?e=BhsbWB
+[sketchlongvideo]: https://www.kaggle.com/datasets/xulouck/sketchlongvideo-dataset

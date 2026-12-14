@@ -90,7 +90,7 @@ SketchLongVideo contains **1,233 aligned sketch/appearance/motion triplets acros
 
 ![SketchLongVideo collection pipeline.](docs/assets/dataset.png)
 
-[Download SketchLongVideo][sketchlongvideo]. The repository includes a small two-shot example from the AI-generated subset; the full dataset and model weights are distributed separately.
+[Download SketchLongVideo][sketchlongvideo] from Kaggle. The repository includes a small two-shot example from the AI-generated subset; the full dataset and model weights are distributed separately.
 
 | Subset | Storyboard sequences | Aligned triplets |
 | --- | ---: | ---: |
@@ -99,7 +99,7 @@ SketchLongVideo contains **1,233 aligned sketch/appearance/motion triplets acros
 | AI-generated | 10 | 100 |
 | **Total** | **126** | **1,233** |
 
-The shared folder is named `SketchLongVideo Dataset`. Every `video_XXX` package contains `sketch`, `static_prompt`, and `story` folders, with matching filename stems:
+The examples below use `SketchLongVideo Dataset` as the local dataset folder. Every `video_XXX` package contains `sketch`, `static_prompt`, and `story` folders, with matching filename stems:
 
 ```text
 SketchLongVideo Dataset/
@@ -158,4 +158,4 @@ tests/               Lightweight pipeline and backend contract tests
 
 DrawVideo uses [ComfyUI](https://github.com/Comfy-Org/ComfyUI), [ComfyUI-GGUF](https://github.com/city96/ComfyUI-GGUF), [ControlNet auxiliary preprocessors](https://github.com/Fannovel16/comfyui_controlnet_aux), Qwen2.5, FLUX.1-dev, FLUX.1 Kontext, Wan2.2, LLaVA-OneVision, and CLIP. Model weights, third-party code, and source datasets retain their respective licenses and usage terms; this repository does not redistribute model weights.
 
-[sketchlongvideo]: https://unisyd-my.sharepoint.com/:f:/g/personal/chuanzhi_xu_sydney_edu_au/IgDJVV8IRQmbSLkgMj7NnchaAS29iBpAs3t2L4Lkr0-0qLQ?e=BhsbWB
+[sketchlongvideo]: https://www.kaggle.com/datasets/xulouck/sketchlongvideo-dataset
